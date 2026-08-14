@@ -21,12 +21,12 @@ jobs:
     - name: Install System Dependencies
       run: |
         sudo apt-get update
-        sudo apt-get install -y build-essential git ffmpeg libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libunwind-dev libgstreamer1.0-dev gstreamer1.0-plugins-base gstreamer1.0-plugins-good openjdk-17-jdk unzip zip ccache
+        sudo apt-get install -y build-essential git ffmpeg libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libportmidi-dev libswscale-dev libavformat-dev libavcodec-dev zlib1g-dev libunwind-dev libgstreamer1.0-dev gstreamer1.0-plugins-base gstreamer1.0-plugins-good openjdk-17-jdk unzip zip ccache libssl-dev
 
     - name: Install Python Dependencies
       run: |
         python -m pip install --upgrade pip setuptools
-        pip install "cython<3.0.0" buildozer kivy==2.3.0 kivymd==1.2.0 requests urllib3 chardet idna certifi openssl
+        pip install "cython<3.0.0" buildozer kivy==2.3.0 kivymd==1.2.0 requests urllib3 chardet idna certifi pyopenssl
 
     - name: Build AAB with Buildozer
       run: |
