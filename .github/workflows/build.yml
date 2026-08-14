@@ -30,7 +30,7 @@ jobs:
 
     - name: Build AAB with Buildozer
       run: |
-        buildozer android release
+        yes | buildozer android release
 
     - name: Upload AAB Artifact
       uses: actions/upload-artifact@v4
